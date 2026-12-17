@@ -1,4 +1,4 @@
-<p align="center"><img src="nlabs-logo.png" width="120" alt="Naut Labs"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/nautlabsio/.github/main/profile/nlabs-logo.png" width="120" alt="Naut Labs"></p>
 
 <h3 align="center">Naut Labs · trading tools for futures traders</h3>
 <p align="center"><b>A backtest is not an edge.</b></p>
